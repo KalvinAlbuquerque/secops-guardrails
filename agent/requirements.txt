@@ -1,0 +1,14 @@
+langgraph>=0.2.0
+langchain-ollama>=0.1.0
+langchain-core>=0.3.0
+faiss-cpu>=1.8.0
+sentence-transformers>=3.0.0
+pandas>=2.0.0
+pytest>=8.0.0
+numpy>=1.26
+plotly>=5.22.0
+
+# --- Backends de nuvem (opcionais — instale só se for usar) ---
+langchain-google-genai>=2.0.0    # backend "gemini"   (env GOOGLE_API_KEY)
+# langchain-openai>=0.1.0         # backend "deepseek" (env DEEPSEEK_API_KEY)
+# langchain-anthropic>=0.1.0      # backend "anthropic" (env ANTHROPIC_API_KEY)
