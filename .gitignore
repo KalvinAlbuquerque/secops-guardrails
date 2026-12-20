@@ -18,9 +18,11 @@ __pycache__/
 *.pkl
 *.zip
 *.pdf
-agent/data/
 agent/scenarios*/
 data/
+!/agent/data/
+/agent/data/*
+!/agent/data/cicids2017.db
 results/
 report/
 .vscode/
